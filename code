@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Viet My College - International Vocational Training</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#07355a",
+              "accent": "#EB0738",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101a22",
+            },
+            fontFamily: {
+              "display": ["Lexend", "Noto Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark font-display text-[#0d151b] dark:text-white overflow-x-hidden">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 w-full border-b border-gray-200 bg-white/95 backdrop-blur-sm dark:bg-[#101a22]/95 dark:border-gray-800">
+<div class="px-4 md:px-10 lg:px-40 py-3 flex items-center justify-between">
+<div class="flex items-center gap-4 text-primary dark:text-white">
+<div class="size-8 flex items-center justify-center rounded bg-primary text-white">
+<span class="material-symbols-outlined text-[20px]">school</span>
+</div>
+<h2 class="text-primary dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">Viet My College</h2>
+</div>
+<nav class="hidden lg:flex items-center gap-8">
+<a class="text-[#0d151b] dark:text-gray-300 hover:text-accent dark:hover:text-accent text-sm font-medium leading-normal transition-colors" href="#">Programs</a>
+<a class="text-[#0d151b] dark:text-gray-300 hover:text-accent dark:hover:text-accent text-sm font-medium leading-normal transition-colors" href="#">About</a>
+<a class="text-[#0d151b] dark:text-gray-300 hover:text-accent dark:hover:text-accent text-sm font-medium leading-normal transition-colors" href="#">Admissions</a>
+<a class="text-[#0d151b] dark:text-gray-300 hover:text-accent dark:hover:text-accent text-sm font-medium leading-normal transition-colors" href="#">Student Life</a>
+<a class="text-[#0d151b] dark:text-gray-300 hover:text-accent dark:hover:text-accent text-sm font-medium leading-normal transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex gap-3">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-primary hover:bg-primary/90 text-white text-sm font-bold leading-normal tracking-[0.015em] transition-colors">
+<span class="truncate">Apply Now</span>
+</button>
+<button class="hidden sm:flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 text-[#0d151b] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] transition-colors">
+<span class="truncate">Login</span>
+</button>
+<button class="lg:hidden flex items-center justify-center p-2 text-primary dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<div class="w-full">
+<div class="relative flex min-h-[600px] flex-col justify-center bg-cover bg-center bg-no-repeat px-4 py-20 md:px-10 lg:px-40" data-alt="Students discussing in a modern university campus setting" style='background-image: linear-gradient(rgba(7, 53, 90, 0.7) 0%, rgba(7, 53, 90, 0.5) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBOiuiRYwqCAOTZe6N12xWEyELczerxqIAxd4M5gazFaKIYVU7ZFKRjpoqBLK8WRqGuKllCiNsmntl1IdEeFhX9VzWGhGBLKIhz_9nVihCzif8Ok3-wk3rPLZfbnSfGkxT-_EwIebBjbW5UrQq1DbyckgJnTyXa65x_E1TrobITsxvd0opBcCNzsD-mtID7asoi4h-2_yKkT3mPQ4zfo6LDdQ-pQOAkEnPmQ_jgw7si5lIR_e7ErsmzH6xh86m6MjKtELVt-IinpLAb");'>
+<div class="flex max-w-[960px] flex-col gap-6 text-left">
+<span class="inline-block w-fit rounded-full bg-accent/90 px-3 py-1 text-xs font-bold uppercase tracking-wider text-white">
+                    Admissions Open 2024
+                </span>
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] md:text-6xl max-w-[800px]">
+                    Vocational Training with International Standards
+                </h1>
+<h2 class="text-gray-200 text-lg font-normal leading-relaxed md:text-xl max-w-[600px]">
+                    Join the EQuest Education Group network and start your career journey today with hands-on learning and industry partnerships.
+                </h2>
+<div class="flex flex-wrap gap-4 mt-4">
+<button class="flex min-w-[140px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-accent hover:bg-accent/90 text-white text-base font-bold leading-normal tracking-[0.015em] transition-all shadow-lg shadow-accent/20">
+<span class="truncate">Explore Programs</span>
+</button>
+<button class="flex min-w-[140px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white border border-white/30 text-base font-bold leading-normal tracking-[0.015em] transition-all">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">play_circle</span>
+<span class="truncate">Watch Video</span>
+</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Stats Section -->
+<div class="bg-white dark:bg-background-dark py-12 border-b border-gray-100 dark:border-gray-800">
+<div class="px-4 md:px-10 lg:px-40 mx-auto max-w-[1440px]">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<div class="flex flex-col gap-1 p-4 border-l-4 border-accent pl-6">
+<p class="text-primary dark:text-white text-4xl font-black leading-tight">98%</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium uppercase tracking-wide">Employment Rate</p>
+</div>
+<div class="flex flex-col gap-1 p-4 border-l-4 border-primary pl-6">
+<p class="text-primary dark:text-white text-4xl font-black leading-tight">15+</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium uppercase tracking-wide">Years Experience</p>
+</div>
+<div class="flex flex-col gap-1 p-4 border-l-4 border-primary pl-6">
+<p class="text-primary dark:text-white text-4xl font-black leading-tight">500+</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium uppercase tracking-wide">Corporate Partners</p>
+</div>
+<div class="flex flex-col gap-1 p-4 border-l-4 border-primary pl-6">
+<p class="text-primary dark:text-white text-4xl font-black leading-tight">10k+</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium uppercase tracking-wide">Alumni Network</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Features / Why Choose Us -->
+<div class="py-20 bg-background-light dark:bg-background-dark">
+<div class="px-4 md:px-10 lg:px-40 mx-auto max-w-[1440px]">
+<div class="flex flex-col gap-12">
+<div class="flex flex-col gap-4 text-center md:text-left">
+<h2 class="text-primary dark:text-white text-3xl font-bold leading-tight md:text-4xl">
+                        Why Choose Viet My College?
+                    </h2>
+<p class="text-gray-600 dark:text-gray-300 text-lg max-w-[720px]">
+                        We prioritize practical skills and international standards to ensure our graduates are job-ready from day one.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Feature 1 -->
+<div class="group flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1a2632] p-8 shadow-sm transition-all hover:shadow-md hover:border-accent/30">
+<div class="size-12 rounded-lg bg-primary/5 dark:bg-white/10 flex items-center justify-center text-primary dark:text-white group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[28px]">handyman</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-[#0d151b] dark:text-white text-xl font-bold">Learning by Doing</h3>
+<p class="text-gray-500 dark:text-gray-400 leading-relaxed">
+                                70% of our curriculum is practice-based, ensuring you gain hands-on experience in real-world environments.
+                            </p>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="group flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1a2632] p-8 shadow-sm transition-all hover:shadow-md hover:border-accent/30">
+<div class="size-12 rounded-lg bg-primary/5 dark:bg-white/10 flex items-center justify-center text-primary dark:text-white group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[28px]">language</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-[#0d151b] dark:text-white text-xl font-bold">International Standards</h3>
+<p class="text-gray-500 dark:text-gray-400 leading-relaxed">
+                                Our curriculum is aligned with international vocational training standards, opening doors to global opportunities.
+                            </p>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="group flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1a2632] p-8 shadow-sm transition-all hover:shadow-md hover:border-accent/30">
+<div class="size-12 rounded-lg bg-primary/5 dark:bg-white/10 flex items-center justify-center text-primary dark:text-white group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[28px]">work_history</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-[#0d151b] dark:text-white text-xl font-bold">Career Support</h3>
+<p class="text-gray-500 dark:text-gray-400 leading-relaxed">
+                                Dedicated career services, internship placements, and industry connections to help you land your dream job.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Video Section -->
+<div class="w-full bg-primary py-20">
+<div class="px-4 md:px-10 lg:px-40 mx-auto max-w-[1440px]">
+<div class="flex flex-col gap-8 items-center text-center mb-10">
+<h2 class="text-white text-3xl font-bold md:text-4xl">Experience Life at Viet My College</h2>
+<p class="text-gray-200 max-w-2xl">See what it's like to study in a modern, dynamic environment designed for your success.</p>
+</div>
+<div class="relative w-full aspect-video rounded-2xl overflow-hidden shadow-2xl group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Large lecture hall with students attending a seminar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDh_TjwJCXuSxAz3GUSaMTwmhkLwT9Yzqt6fLjAvLtuFfnnDCbsxgArOGQkUgnr9AMWV4YnorLXKxWShmo0VpIR61u4jqTsL_UZCg86wTaVnKU9J80nt5nkwPufLqut48AVjnQv_TKJrm1iKcRdshNLelvqoxhdvnS7OaU0giY0fKhVItwT76pXovlSFVA54gY8meQ-oL6PMgMrB_YTCKcaM_YdVM_9nDIJhxcBTtN8vOnS6zvgE8_8z0_tyMutXP-XqWouUpk9NWr"/>
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center group-hover:bg-black/30 transition-colors">
+<div class="size-20 rounded-full bg-accent text-white flex items-center justify-center pl-1 shadow-lg shadow-accent/40 transform transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-[40px]">play_arrow</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Academic Programs -->
+<div class="py-20 bg-white dark:bg-background-dark">
+<div class="px-4 md:px-10 lg:px-40 mx-auto max-w-[1440px]">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="text-primary dark:text-white text-3xl font-bold leading-tight md:text-4xl mb-4">
+                        Academic Programs
+                    </h2>
+<p class="text-gray-600 dark:text-gray-300">Choose the path that fits your passion and career goals.</p>
+</div>
+<a class="hidden md:flex items-center gap-2 text-accent font-bold hover:gap-3 transition-all" href="#">
+                    View All Programs <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Program Card 1 -->
+<div class="flex flex-col rounded-xl overflow-hidden border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1a2632] group hover:shadow-lg transition-all">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Students analyzing business charts on a tablet" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC02mMvY-84BJh0omWc818kLlqcgrRo25uR32EuUXCqRQIQ0Mw745lDI-f-nwPZIx-ax208F2c3HTfu1nYgGSHNS727zvHWvwLV5SPcR-5YFextpzgS_aYSIrZsdtEx6U0Ay5V9xwoLFhDlTmIcjiz2zJlzxqvp8OOkl8lSN1SFx0TRipAZKQ0_E5Wawb9_DKWSQmhIqS6pqoYaS8xeqFTCi54pbVa-A4CliDbgIEzrlonP0dF5GLKaCtvolHmucAZuG4hc52P9-IsG"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="text-xs font-bold text-accent uppercase tracking-wider mb-2">Faculty of Business</div>
+<h3 class="text-xl font-bold text-[#0d151b] dark:text-white mb-3">Business Administration</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-6 flex-1">
+                            Develop leadership skills and strategic thinking for the modern business world.
+                        </p>
+<a class="inline-flex items-center text-primary dark:text-white font-bold text-sm hover:text-accent dark:hover:text-accent transition-colors" href="#">
+                            Learn More <span class="material-symbols-outlined text-base ml-1">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Program Card 2 -->
+<div class="flex flex-col rounded-xl overflow-hidden border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1a2632] group hover:shadow-lg transition-all">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Chef plating a gourmet dish in a kitchen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7MrTq3EvOLhkuYbhW9gEhbPXT1QgGM8jTHhNLhPs8V-7gO7sgTib1HhwFckS8sIXyQyKeo0rF-kAnazY10Px-7rlZEc9osqiDy090h82Dd2sTfQOqq-4I_zPnh4Enuwss7cw6-UGJPQNMyheqVk-H6qj2173ZT9FBPkSz2_DuoKWFQTN0_TKWFFwyUor1dkdaTU2qEJmR03HaqKYbCPFDOEUkjI8GltCpZrTzD52r1Yf2Uc0huoOh8wgIM3OMbGtEDYbUrN8EKZIL"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="text-xs font-bold text-accent uppercase tracking-wider mb-2">Faculty of Tourism</div>
+<h3 class="text-xl font-bold text-[#0d151b] dark:text-white mb-3">Hospitality &amp; Culinary Arts</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-6 flex-1">
+                            Master the art of service and culinary excellence in state-of-the-art kitchens.
+                        </p>
+<a class="inline-flex items-center text-primary dark:text-white font-bold text-sm hover:text-accent dark:hover:text-accent transition-colors" href="#">
+                            Learn More <span class="material-symbols-outlined text-base ml-1">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Program Card 3 -->
+<div class="flex flex-col rounded-xl overflow-hidden border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1a2632] group hover:shadow-lg transition-all">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Designer working on a digital drawing tablet" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA22Mp2il8RuMsUHuOTBWt4pCw-I8VavnpV5dabLDWawKLzFmm3IK5ZVWdjRPKcQb_czCB_YpkXSMHefUez7voke9ycBxYtDBVuSgLz9X7ZIJ6gaS8bqs6x4rvamOo_c26NVhhQTiA4pOjxC4gEkunkm3wameMdhJ0oUiy1mQVhrbnsacw0LY7kqZ6mjLOwlYh9qZPPTnjnXovttohvCbPu-Ul7k7mKdfpCjDj6cefFlgS6evjiXBmMfbA4GxxEZXnsfduHO7YgpnPT"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="text-xs font-bold text-accent uppercase tracking-wider mb-2">Faculty of Design</div>
+<h3 class="text-xl font-bold text-[#0d151b] dark:text-white mb-3">Graphic &amp; Digital Design</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-6 flex-1">
+                            Unleash your creativity with industry-standard tools and design principles.
+                        </p>
+<a class="inline-flex items-center text-primary dark:text-white font-bold text-sm hover:text-accent dark:hover:text-accent transition-colors" href="#">
+                            Learn More <span class="material-symbols-outlined text-base ml-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<div class="mt-8 text-center md:hidden">
+<a class="inline-flex items-center gap-2 text-accent font-bold" href="#">
+                    View All Programs <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Facilities Gallery -->
+<div class="py-20 bg-background-light dark:bg-background-dark">
+<div class="px-4 md:px-10 lg:px-40 mx-auto max-w-[1440px]">
+<div class="mb-12 text-center">
+<h2 class="text-primary dark:text-white text-3xl font-bold leading-tight md:text-4xl mb-4">
+                    World-Class Facilities
+                </h2>
+<p class="text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+                    Our campus is equipped with modern labs, libraries, and recreational spaces to support your academic journey.
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-[600px] md:h-[500px]">
+<div class="md:col-span-2 md:row-span-2 rounded-xl overflow-hidden relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Modern library with shelves of books and study areas" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiduXb7303AHN2t2FBlWRjyNsfTHaqsjgowBxwvDchYaThxKS5DI19nQfIDeEQzhy-byK3ki7TjFm0M8GZoF-smtr26sTSFLDLWy7viaKboBJwBWu4mJUIsxHg1HRxUchxJ6eCV7WcGvT-RgUvOKPcP0cvMZJFWsLjpBp4fPWiFC2xjp3K3p_fSlITTHyTPwrFJ8zmsylGgFU8-SG-FPl3WDyuaWaPlUZqK3yWciYDTIvcolZitSqfUn0AJGX6hiwOvhSxJ9pIPJT2"/>
+<div class="absolute bottom-0 left-0 p-6 bg-gradient-to-t from-black/80 to-transparent w-full">
+<p class="text-white font-bold text-lg">Central Library</p>
+</div>
+</div>
+<div class="md:col-span-1 md:row-span-1 rounded-xl overflow-hidden relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Industrial equipment in a technology lab" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj-CQxbqeK3ma2j95XM-CdiSeqh34Q13QY9qItTW22WfZRk_w0aBMN8wfUH_EOFKuwYxEPxJ-R29Y9PAwXOj2_XhHMarxmkJ8vOErwxAtZ-F_aufVM9IxiLJhU7efTmqSoGHa9O_W2DL_YjqqmEEiCjTHrqsqpkRE5k7QDZ2wZIi2DycxgQx771aBE-pD9XfNKoDz_tOfoMtVwK4CFR1Nqs6zOESkZd1rI9ltrzxxAQYfm46-gIAM67mL-2hh6okhJfNZ47iZ6S-OG"/>
+<div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-black/80 to-transparent w-full">
+<p class="text-white font-bold text-sm">Tech Labs</p>
+</div>
+</div>
+<div class="md:col-span-1 md:row-span-2 rounded-xl overflow-hidden relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Students sitting in a bright green outdoor campus area" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDqofA2CsFHZi5MjNdqhtWcXEXLQvW6E_SbPPMyP0k-Hpfzftvw3xv0yNpicg7nyp-qIFLT0qohhZ43lEoNxQ2K6H5Twl2lKsNvUMDe4BpSXIR0g1POuwF-tFvc-O6-bh2qon8fG0WHuY376uLOaBsz7zXIHm3wP7h-u1H0Ubd7Z4zws6FNOXnF3ff0xJ0x4RwqEdJtJiPt0AoMBjXrARvPrw74DwzvNsoXFITqQgZPADPRASYq3z9YA28rAgVr50482vd3tMUUF4G"/>
+<div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-black/80 to-transparent w-full">
+<p class="text-white font-bold text-sm">Student Lounge</p>
+</div>
+</div>
+<div class="md:col-span-1 md:row-span-1 rounded-xl overflow-hidden relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Group of people in a meeting room with whiteboard" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAo1yC259Qt9DlnamShMMdbY_Dglg8dJLSnoqz2n2O7SeIJXulyiozoSjIuYektaylK-klVFiE2pt34bS8ywR06gPAWgJg9ObelL5rqgCu5BMis-JK70cP3Nw5LkMBYZXPY6bO_8LTOqWnN-W1-v4PEk9JyJkZByQPVKteoeJfF63vKagHhR_m4v0KSgyGLN2E56koHzYLBXrCGOBR6boT8J_lcwkWSAzot-wqapbnGsvYOOs4_W4vkCtCGKZ4HkLxda1zPVgGps9pS"/>
+<div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-black/80 to-transparent w-full">
+<p class="text-white font-bold text-sm">Conference Rooms</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Student Services (Grid of small cards) -->
+<div class="bg-white dark:bg-background-dark py-20 border-t border-gray-100 dark:border-gray-800">
+<div class="px-4 md:px-10 lg:px-40 mx-auto max-w-[1440px]">
+<h2 class="text-primary dark:text-white text-2xl font-bold mb-8">Student Life &amp; Services</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<a class="flex flex-col items-center justify-center gap-3 p-6 rounded-lg bg-background-light dark:bg-[#1a2632] hover:bg-primary/5 dark:hover:bg-primary/20 transition-colors group text-center" href="#">
+<span class="material-symbols-outlined text-4xl text-primary dark:text-white group-hover:text-accent transition-colors">apartment</span>
+<span class="font-bold text-[#0d151b] dark:text-white">Dormitory</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-3 p-6 rounded-lg bg-background-light dark:bg-[#1a2632] hover:bg-primary/5 dark:hover:bg-primary/20 transition-colors group text-center" href="#">
+<span class="material-symbols-outlined text-4xl text-primary dark:text-white group-hover:text-accent transition-colors">groups</span>
+<span class="font-bold text-[#0d151b] dark:text-white">Student Clubs</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-3 p-6 rounded-lg bg-background-light dark:bg-[#1a2632] hover:bg-primary/5 dark:hover:bg-primary/20 transition-colors group text-center" href="#">
+<span class="material-symbols-outlined text-4xl text-primary dark:text-white group-hover:text-accent transition-colors">medical_services</span>
+<span class="font-bold text-[#0d151b] dark:text-white">Health Services</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-3 p-6 rounded-lg bg-background-light dark:bg-[#1a2632] hover:bg-primary/5 dark:hover:bg-primary/20 transition-colors group text-center" href="#">
+<span class="material-symbols-outlined text-4xl text-primary dark:text-white group-hover:text-accent transition-colors">directions_bus</span>
+<span class="font-bold text-[#0d151b] dark:text-white">Transport</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Call to Action / Footer Lead -->
+<div class="bg-accent py-16">
+<div class="px-4 md:px-10 lg:px-40 mx-auto max-w-[960px] text-center">
+<h2 class="text-white text-3xl font-bold mb-6">Ready to Start Your Journey?</h2>
+<p class="text-white/90 text-lg mb-8">
+                Applications for the upcoming semester are now open. Don't miss your chance to study at one of the leading vocational colleges in the region.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary hover:bg-[#062a48] text-white px-8 py-4 rounded-lg font-bold text-lg transition-colors shadow-lg">
+                    Apply Now
+                </button>
+<button class="bg-white text-accent hover:bg-gray-100 px-8 py-4 rounded-lg font-bold text-lg transition-colors shadow-lg">
+                    Contact Admissions
+                </button>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="bg-primary text-white pt-16 pb-8">
+<div class="px-4 md:px-10 lg:px-40 mx-auto max-w-[1440px]">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+<!-- Brand Info -->
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2">
+<div class="size-8 flex items-center justify-center rounded bg-white text-primary">
+<span class="material-symbols-outlined text-[20px]">school</span>
+</div>
+<h2 class="text-xl font-bold">Viet My College</h2>
+</div>
+<p class="text-gray-300 text-sm leading-relaxed">
+                        A member of EQuest Education Group. Providing high-quality vocational training to prepare students for the global workforce.
+                    </p>
+<div class="flex gap-4 mt-2">
+<a class="text-white hover:text-accent transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-white hover:text-accent transition-colors" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+</div>
+</div>
+<!-- Quick Links -->
+<div class="flex flex-col gap-4">
+<h3 class="font-bold text-lg">Quick Links</h3>
+<div class="flex flex-col gap-2">
+<a class="text-gray-300 hover:text-white hover:translate-x-1 transition-all text-sm" href="#">About Us</a>
+<a class="text-gray-300 hover:text-white hover:translate-x-1 transition-all text-sm" href="#">Academic Programs</a>
+<a class="text-gray-300 hover:text-white hover:translate-x-1 transition-all text-sm" href="#">Admissions Process</a>
+<a class="text-gray-300 hover:text-white hover:translate-x-1 transition-all text-sm" href="#">News &amp; Events</a>
+</div>
+</div>
+<!-- Programs -->
+<div class="flex flex-col gap-4">
+<h3 class="font-bold text-lg">Programs</h3>
+<div class="flex flex-col gap-2">
+<a class="text-gray-300 hover:text-white hover:translate-x-1 transition-all text-sm" href="#">Business Administration</a>
+<a class="text-gray-300 hover:text-white hover:translate-x-1 transition-all text-sm" href="#">Hospitality Management</a>
+<a class="text-gray-300 hover:text-white hover:translate-x-1 transition-all text-sm" href="#">Graphic Design</a>
+<a class="text-gray-300 hover:text-white hover:translate-x-1 transition-all text-sm" href="#">Information Technology</a>
+</div>
+</div>
+<!-- Contact -->
+<div class="flex flex-col gap-4">
+<h3 class="font-bold text-lg">Contact Us</h3>
+<div class="flex flex-col gap-3">
+<div class="flex items-start gap-3 text-gray-300 text-sm">
+<span class="material-symbols-outlined text-base mt-0.5 text-accent">location_on</span>
+<span>123 College St, Education District, Ho Chi Minh City, Vietnam</span>
+</div>
+<div class="flex items-center gap-3 text-gray-300 text-sm">
+<span class="material-symbols-outlined text-base text-accent">call</span>
+<span>+84 28 1234 5678</span>
+</div>
+<div class="flex items-center gap-3 text-gray-300 text-sm">
+<span class="material-symbols-outlined text-base text-accent">mail</span>
+<span>admissions@vietmy.edu.vn</span>
+</div>
+</div>
+</div>
+</div>
+<div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-gray-400 text-sm">© 2024 Viet My College. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-gray-400 hover:text-white text-sm" href="#">Privacy Policy</a>
+<a class="text-gray-400 hover:text-white text-sm" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
